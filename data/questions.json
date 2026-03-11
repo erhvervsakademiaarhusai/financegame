@@ -1,0 +1,143 @@
+[
+  {
+    "id": 1,
+    "prompt": "En virksomhed betaler 15.000 kr. på et lån. 6.000 kr. er renter, mens resten reducerer den gæld virksomheden skylder banken. Hvad kaldes den del af betalingen, der reducerer gælden?",
+    "correctAnswer": "Afdrag",
+    "options": [
+      "Afdrag",
+      "Ydelse",
+      "Restgæld",
+      "Afdragsfrihed",
+      "Hovedstol"
+    ],
+    "explanation": "Afdrag er den del af betalingen, der reducerer selve gælden.",
+    "difficulty": "let"
+  },
+  {
+    "id": 2,
+    "prompt": "En virksomhed optager et lån på 500.000 kr., men får kun udbetalt 495.000 kr., fordi banken fratrækker gebyrer ved oprettelsen af lånet. Hvad kaldes det beløb, virksomheden faktisk får udbetalt?",
+    "correctAnswer": "Provenu",
+    "options": [
+      "Provenu",
+      "Hovedstol",
+      "Stiftelsesomkostninger",
+      "Restgæld",
+      "Ydelse"
+    ],
+    "explanation": "Provenu er det beløb, der faktisk kommer til udbetaling efter fradrag.",
+    "difficulty": "let"
+  },
+  {
+    "id": 3,
+    "prompt": "Et lån betales tilbage med 8.000 kr. pr. måned i hele lånets løbetid. I starten er renterne en stor del af beløbet, men senere udgør afdragene en større del. Hvilken låntype passer bedst?",
+    "correctAnswer": "Annuitetslån",
+    "options": [
+      "Annuitetslån",
+      "Serielån",
+      "Stående lån",
+      "Ydelse",
+      "Afdragsfrihed"
+    ],
+    "explanation": "Ved et annuitetslån er den samlede ydelse typisk konstant, mens renteandelen falder og afdragsandelen stiger over tid.",
+    "difficulty": "mellem"
+  },
+  {
+    "id": 4,
+    "prompt": "To lån har begge en nominel rente på 4 %, men det ene har højere gebyrer og er derfor reelt dyrere pr. år. Hvilket begreb bruges til at sammenligne lånenes samlede årlige omkostning i én procent?",
+    "correctAnswer": "Effektiv rente / ÅOP",
+    "options": [
+      "Effektiv rente / ÅOP",
+      "Nominel rente",
+      "Rentesats",
+      "Kalkulationsrente",
+      "Bidragssats",
+      "Stiftelsesomkostninger"
+    ],
+    "explanation": "Effektiv rente eller ÅOP samler rente og øvrige omkostninger i én årlig procentsats.",
+    "difficulty": "mellem"
+  },
+  {
+    "id": 5,
+    "prompt": "En virksomhed optager et lån på 1.000.000 kr. Beløbet skal tilbagebetales over flere år gennem afdrag. Hvad kaldes selve det oprindelige lånebeløb?",
+    "correctAnswer": "Hovedstol",
+    "options": [
+      "Hovedstol",
+      "Provenu",
+      "Restgæld",
+      "Afdrag",
+      "Løbetid"
+    ],
+    "explanation": "Hovedstolen er det oprindelige lånebeløb.",
+    "difficulty": "let"
+  },
+  {
+    "id": 6,
+    "prompt": "En virksomhed betaler kun renter hvert år på sit lån. Først ved udløb om 5 år betales hele lånebeløbet tilbage på én gang. Hvilken låntype er der tale om?",
+    "correctAnswer": "Stående lån",
+    "options": [
+      "Stående lån",
+      "Annuitetslån",
+      "Serielån",
+      "Afdragsfrihed",
+      "Løbetid"
+    ],
+    "explanation": "Ved et stående lån betales hovedstolen først tilbage ved lånets udløb, mens der løbende betales renter.",
+    "difficulty": "mellem"
+  },
+  {
+    "id": 7,
+    "prompt": "En virksomhed optager et lån den 1. januar 2026, og aftalen siger, at lånet skal være fuldt tilbagebetalt den 1. januar 2036. Hvilket begreb beskriver denne tidsperiode?",
+    "correctAnswer": "Løbetid",
+    "options": [
+      "Løbetid",
+      "Ydelse",
+      "Hovedstol",
+      "Restgæld",
+      "Afdragsfrihed"
+    ],
+    "explanation": "Løbetid er den samlede periode fra lånet optages, til det er tilbagebetalt.",
+    "difficulty": "let"
+  },
+  {
+    "id": 8,
+    "prompt": "En bank oplyser, at renten på et lån er 4 %. Denne procent angiver prisen for at låne penge, men tager ikke højde for gebyrer og andre låneomkostninger. Hvad kaldes denne rente?",
+    "correctAnswer": "Nominel rente",
+    "options": [
+      "Nominel rente",
+      "Effektiv rente / ÅOP",
+      "Rentesats",
+      "Bidragssats",
+      "Kalkulationsrente"
+    ],
+    "explanation": "Nominel rente er den oplyste rente uden gebyrer og øvrige omkostninger.",
+    "difficulty": "let"
+  },
+  {
+    "id": 9,
+    "prompt": "En virksomhed betaler hver måned 12.000 kr. på et lån. Beløbet består dels af betaling for at låne pengene og dels af en nedbringelse af gælden. Hvad kaldes den samlede betaling?",
+    "correctAnswer": "Ydelse",
+    "options": [
+      "Ydelse",
+      "Afdrag",
+      "Provenu",
+      "Restgæld",
+      "Nominel rente"
+    ],
+    "explanation": "Ydelsen er den samlede betaling pr. termin og består typisk af renter og afdrag.",
+    "difficulty": "let"
+  },
+  {
+    "id": 10,
+    "prompt": "På et lån betaler man hvert kvartal præcis 25.000 kr. i afdrag. I starten er den samlede betaling høj, men den falder over tid, fordi renteudgiften bliver mindre. Hvilken låntype er det?",
+    "correctAnswer": "Serielån",
+    "options": [
+      "Serielån",
+      "Annuitetslån",
+      "Stående lån",
+      "Afdrag",
+      "Ydelse"
+    ],
+    "explanation": "Ved et serielån er afdraget konstant, mens den samlede ydelse falder over tid, fordi rentebetalingen bliver mindre.",
+    "difficulty": "mellem"
+  }
+]
